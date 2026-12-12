@@ -58,5 +58,5 @@ For best results, use a clear photo or drawing of a single digit with good contr
 - NumPy
 - Pillow
 
-##Important note
+## Important note
 run train.py atleast once before running predict.py
