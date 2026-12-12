@@ -57,3 +57,6 @@ For best results, use a clear photo or drawing of a single digit with good contr
 - Python 3
 - NumPy
 - Pillow
+
+##Important note
+run train.py atleast once before running predict.py
